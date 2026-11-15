@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-08T23:44:52.082663+00:00",
+  "updated_at_utc": "2026-11-15T23:59:11.383564+00:00",
   "libraries": [
     {
       "library": "lige",
@@ -7,9 +7,9 @@
       "source_used": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/refs/heads/main/lige-emby-icon.json",
       "fallback_source": false,
       "source_errors": [],
-      "source_total": 594,
-      "total": 594,
-      "mirrored": 594,
+      "source_total": 595,
+      "total": 595,
+      "mirrored": 595,
       "cached_images_retained": 0,
       "older_entries_preserved": 0,
       "original_urls_retained": 0,
@@ -22,9 +22,9 @@
       "source_used": "https://emby-icon.vercel.app/TFEL-Emby.json",
       "fallback_source": false,
       "source_errors": [],
-      "source_total": 572,
-      "total": 577,
-      "mirrored": 577,
+      "source_total": 573,
+      "total": 578,
+      "mirrored": 578,
       "cached_images_retained": 0,
       "older_entries_preserved": 5,
       "original_urls_retained": 0,

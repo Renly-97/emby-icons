@@ -11855,5 +11855,17 @@
     "etag": "\"42337455bb694885325d5d73550d7cbe09f07d594072005d09a2081be46663b9\"",
     "last_modified": null,
     "source_used": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/Navyouqu9527-emby.png"
+  },
+  "lige|https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/handou(1)-emby.png": {
+    "path": "images/lige/f0a8b0dc52795067cc73f7c5de5e169bcfe9be27bb0877f0c1056cfb9fdd9702.png",
+    "etag": "\"57131b5a64f97e8b9e90f664b8c0ed0ad07877cc73fbf239ed5cda7f26aa8a7b\"",
+    "last_modified": null,
+    "source_used": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/handou(1)-emby.png"
+  },
+  "tfel|https://emby-icon.vercel.app/icons/V1.png": {
+    "path": "images/tfel/92fa98ee27969a988412ff1ffe68b77f68b7f9e954350323757113b9fe2fb0e5.png",
+    "etag": "\"e32af1ec6c1be5bddd52f21c5f3a9515\"",
+    "last_modified": "Sat, 14 Nov 2026 18:58:47 GMT",
+    "source_used": "https://emby-icon.vercel.app/icons/V1.png"
   }
 }
