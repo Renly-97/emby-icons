@@ -136,7 +136,7 @@
     },
     {
       "name": "senplayer",
-      "url": "https://raw.githubusercontent.com/Renly-97/emby-icons/main/images/lige/a6f8cae56499a7e00c94541263eedd78494de85e92b3d03fa0dd044e40af01a3.png"
+      "url": "https://raw.githubusercontent.com/Renly-97/emby-icons/main/images/lige/e93e4fa2e48072f8ff1147fc1be91cc9029c2db354e0db707e2388898c03d084.png"
     },
     {
       "name": "NAS",
@@ -1111,6 +1111,10 @@
       "url": "https://raw.githubusercontent.com/Renly-97/emby-icons/main/images/lige/ac4d4da1de9146d6b83836e03349568e4dee832cda91cad8ee785554efaaa0f5.png"
     },
     {
+      "name": "lueluelue-emby",
+      "url": "https://raw.githubusercontent.com/Renly-97/emby-icons/main/images/lige/1f2dea5a77f5712942e080d24d4c3c6684a93da037a0b7e7a27d18aef538a30e.png"
+    },
+    {
       "name": "Lumen-emby",
       "url": "https://raw.githubusercontent.com/Renly-97/emby-icons/main/images/lige/a8fcf8a6fd6ae7923671cde47db3c3e78f76290f56c958cffa602db8f4e8f447.png"
     },
@@ -1269,6 +1273,10 @@
     {
       "name": "moli",
       "url": "https://raw.githubusercontent.com/Renly-97/emby-icons/main/images/lige/8796c0b23b5b49d8cb992b5ed72b8fb7e47789c581c636bdd5a4878f3341cbc0.png"
+    },
+    {
+      "name": "Monta-emby",
+      "url": "https://raw.githubusercontent.com/Renly-97/emby-icons/main/images/lige/3804d76857bead1ea1d88c549f0158bfe89d544513b3b8eee27f0f333999fb36.png"
     },
     {
       "name": "mooguu(1)-emby",
@@ -1503,12 +1511,12 @@
       "url": "https://raw.githubusercontent.com/Renly-97/emby-icons/main/images/lige/a00856ea17c58a7ca8cc9e5b5246207627b53312206c972a032f3f1950b4e1a4.png"
     },
     {
-      "name": "pandatv-emby",
-      "url": "https://raw.githubusercontent.com/Renly-97/emby-icons/main/images/lige/4bb70b52f317bb3009794d878b0424b28f9cffa658556f58b45b205779fa0c09.png"
-    },
-    {
       "name": "pandaTV-emby",
       "url": "https://raw.githubusercontent.com/Renly-97/emby-icons/main/images/lige/2a3656e1008556cf4a4663ea241f35906db0827119c50651550403baba37056b.png"
+    },
+    {
+      "name": "pandatv-emby",
+      "url": "https://raw.githubusercontent.com/Renly-97/emby-icons/main/images/lige/4bb70b52f317bb3009794d878b0424b28f9cffa658556f58b45b205779fa0c09.png"
     },
     {
       "name": "pandaxiongmao-emby",
