@@ -15335,5 +15335,23 @@
     "etag": "\"193b2fa9fad807dff80f7f644e84119c381f68f90f5d232d58fb74593a7993d1\"",
     "last_modified": null,
     "source_used": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/heisexingqiwuBlack_Friday-emby.png"
+  },
+  "lige|https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/Driv-emby.png": {
+    "path": "images/lige/b141acefb93dab0c4ef44f38c4fc6ba6d97c19edc504accf53737d9821cc5fce.png",
+    "etag": "\"45f28d2011ba09237f1fda448dbdab94c790d37eadf13e04271b5413b967b6b4\"",
+    "last_modified": null,
+    "source_used": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/Driv-emby.png"
+  },
+  "lige|https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/nonmini-emby.png": {
+    "path": "images/lige/ca992b546b56f042282e2f17f7b54208f4e7c56eec1b719a9e7cd82ac5d8016e.png",
+    "etag": "\"4fcc2796910b32b9e38c9e8a061349299de88c802f9cd0b40836cd24db4c2fb8\"",
+    "last_modified": null,
+    "source_used": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/nonmini-emby.png"
+  },
+  "lige|https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/zhixiang-emby.png": {
+    "path": "images/lige/13e333975663b315480a11cde8ea65722ae6cc10e6e37876919471e688c147e2.png",
+    "etag": "\"edff7e0c5fb1ff3de202090b34f354287f3226d3236b12dbc10b044bb5c187d0\"",
+    "last_modified": null,
+    "source_used": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/emby/zhixiang-emby.png"
   }
 }
